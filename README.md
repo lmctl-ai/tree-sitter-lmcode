@@ -1,5 +1,7 @@
 # tree-sitter-lmcode
 
+Documentation: [Quick reference](https://www.lmctl.com/tools/tree-sitter-lmcode/) | [LLM skill](https://www.lmctl.com/tools/tree-sitter-lmcode/skill.html) | [Guide](https://www.lmctl.com/tools/tree-sitter-lmcode/guide.html) | [Reference](https://www.lmctl.com/tools/tree-sitter-lmcode/reference.html)
+
 MIT-licensed tree-sitter syntax grammar for **lmcode**, the typed language inside
 lmscript `_lmcode_` blocks. Copyright Lattice Systems LLC. Maintainer/sync owner:
 the lmctl lmscript team (`lmctl-ai`). This parser is for analysis and editor tools;
