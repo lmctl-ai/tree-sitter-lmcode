@@ -6,7 +6,7 @@ Tree-sitter grammar for lmcode (the typed language in lmscript `_lmcode_` blocks
 
 ```repo-map
 repo: lmctl-ai/tree-sitter-lmcode
-depends_on: lmctl-ai/lmcode, lmctl-ai/lmcode-cpp, lmctl-ai/lmok, lmctlhq/lmctl-mono
+depends_on: lmctl-ai/lmcode, lmctl-ai/lmcode-cpp, lmctlhq/lmctl-mono
 ```
 
 ## Start here
